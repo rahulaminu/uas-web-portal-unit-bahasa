@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Tes Bahasa &amp; Info Tarif — Portal Resmi Unit Bahasa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F294A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001B3B',
+        'primary-hover': '#183152',
+        'teal': '#0D9488',
+        'on-teal': '#00201D',
+        'secondary-dark': '#006A61',
+        'on-secondary-dark': '#FFFFFF',
+        'teal-container': '#E6FAF7',
+        'on-teal-container': '#003732',
+        'amber': '#D97706',
+        'on-amber': '#0F172A',
+        'amber-container': '#FFEDE3',
+        'on-amber-container': '#4D2600',
+        'surface': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006A61',
+        'on-success': '#FFFFFF',
+        'warning': '#B56100',
+        'on-warning': '#060606',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navbar (Same shell as BerandaDesktop) -->
+    <header class="sticky top-0 z-40 bg-surface-card border-b border-outline">
+      <div class="max-w-[1240px] mx-auto px-page-margin h-[72px] flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-3 shrink-0">
+          <div class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-primary leading-tight" data-design-text-token="title-md">Unit Bahasa</span>
+            <span class="font-body text-label-md text-on-surface-muted leading-tight" data-design-text-token="label-md">Perguruan Tinggi</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Beranda</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#profil" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Profil</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#program" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Program</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#fasilitas" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Fasilitas</a>
+          <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1" data-design-text-token="label-lg">Jadwal Tes &amp; Tarif</a>
+          <a href="../berita-pengumuman/BeritaPengumuman.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Informasi</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-surface-card text-primary border border-outline-strong hover:bg-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg">Masuk Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Header + Banner Alur Pendaftaran -->
+      <section class="bg-surface-card border-b border-outline">
+        <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-secondary-dark" data-design-text-token="label-md">MODUL KHUSUS PENDAFTARAN</span>
+            <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Jadwal Tes Bahasa &amp; Info Tarif</h1>
+            <p class="font-body text-body-lg text-on-surface-muted max-w-prose" data-design-text-token="body-lg">
+              Daftar lengkap jadwal pelaksanaan tes kemampuan bahasa resmi beserta rincian tarif internal (Mahasiswa/Dosen) dan eksternal (Umum).
+            </p>
+          </div>
+
+          <!-- Banner Ringkas Alur Pendaftaran -->
+          <div class="bg-primary-container border border-outline rounded-md p-gutter-md grid grid-cols-4 gap-gutter-md">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center shrink-0 tabular-nums">1</span>
+              <span class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm"><strong>Pilih Jadwal</strong> &amp; periksa kuota tersedia</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center shrink-0 tabular-nums">2</span>
+              <span class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm"><strong>Isi Data</strong> &amp; pilih kategori tarif</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center shrink-0 tabular-nums">3</span>
+              <span class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm"><strong>Bayar Virtual Account</strong> sesuai nominal</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-8 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center shrink-0 tabular-nums">4</span>
+              <span class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm"><strong>Cetak Kartu Peserta</strong> &amp; ikuti tes</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter Bar + Tabel Jadwal Tes -->
+      <section class="max-w-[1240px] mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+        <!-- Bar Filter & Pencarian -->
+        <div class="bg-surface-card border border-outline rounded-md p-gutter-md grid grid-cols-12 gap-gutter-md items-end">
+          <div class="col-span-6">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Cari Nama Tes</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-on-surface-muted text-[20px] pointer-events-none" aria-hidden="true">search</span>
+                <input id="searchInput" type="search" placeholder="Cari nama jadwal, misalnya TOEFL Prediction atau UKBI..." class="w-full rounded border border-outline-strong bg-surface-card pl-10 pr-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary">
+              </div>
+            </label>
+          </div>
+
+          <div class="col-span-3">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Jenis Tes</span>
+              <select id="typeFilter" class="w-full rounded border border-outline-strong bg-surface-card px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="Semua">Semua Jenis Tes</option>
+                <option value="TOEFL Prediction">TOEFL Prediction</option>
+                <option value="TOEFL ITP">TOEFL ITP</option>
+                <option value="TOEIC">TOEIC</option>
+                <option value="IELTS">IELTS</option>
+                <option value="UKBI">UKBI</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="col-span-3">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Status</span>
+              <select id="statusFilter" class="w-full rounded border border-outline-strong bg-surface-card px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="Semua">Semua Status</option>
+                <option value="Buka">Buka</option>
+                <option value="Penuh">Penuh</option>
+                <option value="Ditutup">Ditutup</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Tabel Daftar Jadwal Tes (Desktop 1366px) -->
+        <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface border-b border-outline">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-on-surface-muted">Nama &amp; Jenis Tes</th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-on-surface-muted">Tanggal &amp; Jam</th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-on-surface-muted">Lokasi / Mode</th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-on-surface-muted">Kuota</th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-on-surface-muted">Tarif Mahasiswa</th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-on-surface-muted">Tarif Umum</th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-on-surface-muted">Status</th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-on-surface-muted text-right">Aksi Detail</th>
+              </tr>
+            </thead>
+            <tbody id="scheduleTableBody" class="divide-y divide-outline">
+              <tr data-type="TOEFL Prediction" data-status="Buka" class="hover:bg-surface transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="font-title text-title-md text-on-surface">TOEFL Prediction Gelombang I</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">TOEFL Prediction</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums">
+                  <div class="font-body text-body-md text-on-surface">12 Jan 2027</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">08.30 – 11.00 WIB</div>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="font-body text-body-md text-on-surface">Offline</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">Ruang CBT Lt. 2</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">18 / 40</td>
+                <td class="px-gutter-md py-4 tabular-nums font-label text-label-lg text-primary">Rp 75.000</td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">Rp 150.000</td>
+                <td class="px-gutter-md py-4">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-teal-container text-on-teal-container font-label text-label-md">Buka</span>
+                </td>
+                <td class="px-gutter-md py-4 text-right">
+                  <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="inline-flex items-center px-3.5 py-1.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-md">Detail</a>
+                </td>
+              </tr>
+
+              <tr data-type="TOEFL ITP" data-status="Buka" class="hover:bg-surface transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="font-title text-title-md text-on-surface">TOEFL ITP Digital Remote</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">TOEFL ITP</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums">
+                  <div class="font-body text-body-md text-on-surface">15 Jan 2027</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">09.00 – 11.30 WIB</div>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="font-body text-body-md text-on-surface">Online</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">Zoom &amp; ETS Browser</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">9 / 25</td>
+                <td class="px-gutter-md py-4 tabular-nums font-label text-label-lg text-primary">Rp 550.000</td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">Rp 625.000</td>
+                <td class="px-gutter-md py-4">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-teal-container text-on-teal-container font-label text-label-md">Buka</span>
+                </td>
+                <td class="px-gutter-md py-4 text-right">
+                  <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="inline-flex items-center px-3.5 py-1.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-md">Detail</a>
+                </td>
+              </tr>
+
+              <tr data-type="TOEIC" data-status="Buka" class="hover:bg-surface transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="font-title text-title-md text-on-surface">TOEIC Sertifikasi Karier</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">TOEIC</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums">
+                  <div class="font-body text-body-md text-on-surface">17 Jan 2027</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">08.00 – 10.30 WIB</div>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="font-body text-body-md text-on-surface">Offline</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">Lab Bahasa 1</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">24 / 40</td>
+                <td class="px-gutter-md py-4 tabular-nums font-label text-label-lg text-primary">Rp 450.000</td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">Rp 575.000</td>
+                <td class="px-gutter-md py-4">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-teal-container text-on-teal-container font-label text-label-md">Buka</span>
+                </td>
+                <td class="px-gutter-md py-4 text-right">
+                  <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="inline-flex items-center px-3.5 py-1.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-md">Detail</a>
+                </td>
+              </tr>
+
+              <tr data-type="UKBI" data-status="Penuh" class="hover:bg-surface transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="font-title text-title-md text-on-surface">UKBI Adaptif Gelombang I</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">UKBI</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums">
+                  <div class="font-body text-body-md text-on-surface">20 Jan 2027</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">13.00 – 15.00 WIB</div>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="font-body text-body-md text-on-surface">Offline</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">Ruang CBT Lt. 2</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">0 / 40</td>
+                <td class="px-gutter-md py-4 tabular-nums font-label text-label-lg text-primary">Rp 50.000</td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">Rp 135.000</td>
+                <td class="px-gutter-md py-4">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-amber-container text-on-amber-container font-label text-label-md">Penuh</span>
+                </td>
+                <td class="px-gutter-md py-4 text-right">
+                  <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="inline-flex items-center px-3.5 py-1.5 rounded border border-outline-strong bg-surface-card text-primary hover:bg-primary-container font-label text-label-md">Detail</a>
+                </td>
+              </tr>
+
+              <tr data-type="IELTS" data-status="Buka" class="hover:bg-surface transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="font-title text-title-md text-on-surface">IELTS Academic Simulation</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">IELTS</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums">
+                  <div class="font-body text-body-md text-on-surface">24 Jan 2027</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">08.00 – 12.00 WIB</div>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="font-body text-body-md text-on-surface">Offline</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">Aula Gedung Bahasa</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">14 / 30</td>
+                <td class="px-gutter-md py-4 tabular-nums font-label text-label-lg text-primary">Rp 225.000</td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">Rp 325.000</td>
+                <td class="px-gutter-md py-4">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-teal-container text-on-teal-container font-label text-label-md">Buka</span>
+                </td>
+                <td class="px-gutter-md py-4 text-right">
+                  <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="inline-flex items-center px-3.5 py-1.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-md">Detail</a>
+                </td>
+              </tr>
+
+              <tr data-type="TOEFL Prediction" data-status="Ditutup" class="hover:bg-surface transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="font-title text-title-md text-on-surface">TOEFL Prediction Periode Desember</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">TOEFL Prediction</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums">
+                  <div class="font-body text-body-md text-on-surface">28 Des 2026</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">08.30 – 11.00 WIB</div>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="font-body text-body-md text-on-surface">Offline</div>
+                  <div class="font-body text-body-sm text-on-surface-muted">Ruang CBT Lt. 2</div>
+                </td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">40 / 40</td>
+                <td class="px-gutter-md py-4 tabular-nums font-label text-label-lg text-primary">Rp 75.000</td>
+                <td class="px-gutter-md py-4 tabular-nums font-body text-body-md text-on-surface">Rp 150.000</td>
+                <td class="px-gutter-md py-4">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-md">Ditutup</span>
+                </td>
+                <td class="px-gutter-md py-4 text-right">
+                  <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="inline-flex items-center px-3.5 py-1.5 rounded border border-outline-strong bg-surface-card text-primary hover:bg-primary-container font-label text-label-md">Detail</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- Paginasi -->
+          <div class="px-gutter-md py-gutter-md bg-surface border-t border-outline flex items-center justify-between">
+            <span class="font-body text-body-sm text-on-surface-muted tabular-nums">Menampilkan 1–6 dari 18 jadwal tes</span>
+            <nav aria-label="Paginasi" class="flex items-center gap-1.5">
+              <button type="button" disabled class="px-3 py-1.5 rounded border border-outline bg-surface-card text-on-surface-muted font-label text-label-md cursor-not-allowed">Sebelumnya</button>
+              <button type="button" class="px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-md tabular-nums">1</button>
+              <button type="button" class="px-3 py-1.5 rounded border border-outline bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-md tabular-nums">2</button>
+              <button type="button" class="px-3 py-1.5 rounded border border-outline bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-md tabular-nums">3</button>
+              <button type="button" class="px-3 py-1.5 rounded border border-outline bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-md">Berikutnya</button>
+            </nav>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-on-primary">
+      <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-xl flex items-center justify-between font-body text-body-sm text-primary-container">
+        <span>© 2027 Unit Bahasa Perguruan Tinggi. Gedung Pusat Bahasa Lt. 1–3.</span>
+        <span>unitbahasa@kampus.ac.id • (0274) 550-2190</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('searchInput');
+      var typeFilter = document.getElementById('typeFilter');
+      var statusFilter = document.getElementById('statusFilter');
+      var rows = document.querySelectorAll('#scheduleTableBody tr');
+
+      function applyFilters() {
+        var q = (searchInput.value || '').toLowerCase();
+        var t = typeFilter.value;
+        var s = statusFilter.value;
+
+        rows.forEach(function (row) {
+          var text = row.textContent.toLowerCase();
+          var rowType = row.getAttribute('data-type');
+          var rowStatus = row.getAttribute('data-status');
+          var matchQ = text.indexOf(q) !== -1;
+          var matchT = t === 'Semua' || rowType === t;
+          var matchS = s === 'Semua' || rowStatus === s;
+          if (matchQ && matchT && matchS) {
+            row.removeAttribute('hidden');
+          } else {
+            row.setAttribute('hidden', '');
+          }
+        });
+      }
+
+      searchInput.addEventListener('input', applyFilters);
+      typeFilter.addEventListener('change', applyFilters);
+      statusFilter.addEventListener('change', applyFilters);
+    })();
+  </script>
+
+
+</body></html>

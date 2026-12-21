@@ -1,0 +1,428 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tambah / Edit Jadwal Tes &amp; Tarif — Panel Admin Unit Bahasa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F294A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001B3B',
+        'primary-hover': '#183152',
+        'teal': '#0D9488',
+        'on-teal': '#00201D',
+        'secondary-dark': '#006A61',
+        'on-secondary-dark': '#FFFFFF',
+        'teal-container': '#E6FAF7',
+        'on-teal-container': '#003732',
+        'amber': '#D97706',
+        'on-amber': '#0F172A',
+        'amber-container': '#FFEDE3',
+        'on-amber-container': '#4D2600',
+        'surface': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006A61',
+        'on-success': '#FFFFFF',
+        'warning': '#B56100',
+        'on-warning': '#060606',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sidebar Kiri Navy Gelap (#0F294A) -->
+    <aside class="w-64 shrink-0 bg-primary text-on-primary flex flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded bg-surface-card text-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-primary leading-tight">Unit Bahasa</span>
+            <span class="font-body text-label-sm text-primary-container leading-tight">Panel Pengelola</span>
+          </div>
+        </a>
+
+        <nav aria-label="Menu Admin" class="flex flex-col gap-1.5">
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-secondary-dark text-on-secondary-dark font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+            <span>Jadwal Tes &amp; Tarif</span>
+          </a>
+          <a href="../berita-pengumuman/BeritaPengumuman.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">newspaper</span>
+            <span>Berita &amp; Pengumuman</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span>Program</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">meeting_room</span>
+            <span>Fasilitas</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span>Pengaturan Situs</span>
+          </a>
+          <a href="../admin-manajemen-pengguna/AdminManajemenPengguna.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_accounts</span>
+            <span>Manajemen Pengguna</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-primary-hover">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-2 font-label text-label-md text-primary-container hover:text-on-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+          <span>Lihat Portal Publik</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Topbar Admin -->
+      <header class="h-[68px] bg-surface-card border-b border-outline px-gutter-xl flex items-center justify-between">
+        <h1 class="font-headline text-title-lg text-on-surface">Tambah / Edit Jadwal Tes Bahasa &amp; Tarif</h1>
+        <div class="flex items-center gap-gutter-md">
+          <div class="flex items-center gap-2.5">
+            <span class="font-label text-label-lg text-on-surface">Dr. Hendra Wijaya</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Admin</span>
+          </div>
+          <a href="../beranda-desktop/BerandaDesktop.html" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded border border-outline-strong bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span>Logout</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-lg max-w-5xl">
+
+        <!-- Breadcrumb & Back -->
+        <div class="flex items-center justify-between">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-body-sm text-on-surface-muted">
+            <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="hover:text-primary">Jadwal Tes &amp; Tarif</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-on-surface font-label">Tambah / Edit Jadwal Tes</span>
+          </nav>
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded border border-outline-strong bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span>Kembali ke Daftar</span>
+          </a>
+        </div>
+
+        <!-- Notifikasi Alert Sukses di Bagian Atas Form -->
+        <div id="successAlert" role="status" class="bg-teal-container border border-secondary-dark rounded-md px-gutter-md py-3 flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-3 text-on-teal-container">
+            <span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">check_circle</span>
+            <p class="font-body text-body-md">
+              <strong class="font-label">Berhasil!</strong> Data jadwal tes bahasa dan konfigurasi tarif telah disimpan ke sistem.
+            </p>
+          </div>
+          <button type="button" id="closeSuccessAlert" aria-label="Tutup notifikasi" class="text-on-teal-container hover:opacity-75 p-1 rounded cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Kartu Form 2 Kolom -->
+        <section class="bg-surface-card border border-outline rounded-md shadow-sm p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between border-b border-outline pb-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-sm text-on-surface">Formulir Jadwal Tes Bahasa &amp; Tarif</h2>
+              <p class="font-body text-body-sm text-on-surface-muted">Isi detail pelaksanaan tes, kuota peserta, serta tarif internal dan eksternal.</p>
+            </div>
+            <span class="px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-label text-label-md">Laravel Resource Form</span>
+          </div>
+
+          <form id="jadwalForm" class="grid grid-cols-2 gap-gutter-lg" novalidate>
+
+            <!-- Judul Tes -->
+            <div class="flex flex-col gap-1.5">
+              <label for="judulTes" class="font-label text-label-md text-on-surface">Judul Tes <span class="text-error">*</span></label>
+              <input id="judulTes" type="text" value="TOEFL Prediction Gelombang II" placeholder="Contoh: TOEFL Prediction Gelombang II" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            </div>
+
+            <!-- Slug (otomatis) -->
+            <div class="flex flex-col gap-1.5">
+              <label for="slugTes" class="font-label text-label-md text-on-surface">Slug (Otomatis)</label>
+              <div class="flex items-center rounded border border-outline-strong bg-surface-subtle overflow-hidden">
+                <span class="px-3 py-2 font-body text-body-sm text-on-surface-muted border-r border-outline-strong bg-surface shrink-0 whitespace-nowrap">/jadwal-tes/</span>
+                <input id="slugTes" type="text" value="toefl-prediction-gelombang-ii" readonly class="w-full bg-transparent border-0 px-3 py-2 font-body text-body-md text-on-surface-muted focus:ring-0">
+              </div>
+            </div>
+
+            <!-- Jenis Tes -->
+            <div class="flex flex-col gap-1.5">
+              <label for="jenisTes" class="font-label text-label-md text-on-surface">Jenis Tes <span class="text-error">*</span></label>
+              <select id="jenisTes" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                <option value="TOEFL Prediction" selected>TOEFL Prediction</option>
+                <option value="TOEFL ITP">TOEFL ITP</option>
+                <option value="TOEIC">TOEIC</option>
+                <option value="IELTS">IELTS</option>
+                <option value="UKBI">UKBI</option>
+              </select>
+            </div>
+
+            <!-- Tanggal Pelaksanaan -->
+            <div class="flex flex-col gap-1.5">
+              <label for="tanggalTes" class="font-label text-label-md text-on-surface">Tanggal Pelaksanaan <span class="text-error">*</span></label>
+              <input id="tanggalTes" type="date" value="2027-01-25" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+            </div>
+
+            <!-- Jam Mulai & Jam Selesai -->
+            <div class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Jam Mulai &amp; Jam Selesai (WIB) <span class="text-error">*</span></span>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <input aria-label="Jam Mulai" type="time" value="08:30" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+                <input aria-label="Jam Selesai" type="time" value="11:00" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-primary">
+              </div>
+            </div>
+
+            <!-- Mode (Offline/Online/Hybrid) -->
+            <div class="flex flex-col gap-1.5">
+              <label for="modeTes" class="font-label text-label-md text-on-surface">Mode Pelaksanaan <span class="text-error">*</span></label>
+              <select id="modeTes" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                <option value="Offline" selected>Offline (Tatap Muka)</option>
+                <option value="Online">Online (Daring)</option>
+                <option value="Hybrid">Hybrid</option>
+              </select>
+            </div>
+
+            <!-- Lokasi Ruangan -->
+            <div class="flex flex-col gap-1.5">
+              <label for="lokasiRuangan" class="font-label text-label-md text-on-surface">Lokasi Ruangan <span class="text-error">*</span></label>
+              <input id="lokasiRuangan" type="text" value="Ruang CBT Gedung Pusat Bahasa Lt. 2" placeholder="Contoh: Ruang CBT Lt. 2 / Zoom Meeting" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            </div>
+
+            <!-- Kuota (dengan contoh pesan error validasi server) -->
+            <div class="flex flex-col gap-1.5">
+              <label for="kuotaPeserta" class="font-label text-label-md text-on-surface">Kuota Peserta <span class="text-error">*</span></label>
+              <input id="kuotaPeserta" type="number" value="2" aria-invalid="true" aria-describedby="kuotaError" class="rounded border border-error bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface tabular-nums focus:border-error focus:ring-error">
+              <p id="kuotaError" class="flex items-center gap-1.5 font-body text-body-sm text-error">
+                <span class="material-symbols-outlined text-[16px] shrink-0" aria-hidden="true">error</span>
+                <span>Kuota minimal 5 peserta untuk sesi tes offline di Ruang CBT.</span>
+              </p>
+            </div>
+
+            <!-- Tarif Mahasiswa (Rp) -->
+            <div class="flex flex-col gap-1.5">
+              <label for="tarifMahasiswa" class="font-label text-label-md text-on-surface">Tarif Mahasiswa (Rp) <span class="text-error">*</span></label>
+              <div class="flex items-center rounded border border-outline-strong bg-surface-card overflow-hidden focus-within:border-primary">
+                <span class="px-3 py-2 font-label text-label-md text-on-surface-muted bg-surface-subtle border-r border-outline-strong">Rp</span>
+                <input id="tarifMahasiswa" type="number" value="75000" class="w-full border-0 px-3.5 py-2 font-body text-body-md text-on-surface tabular-nums focus:ring-0">
+              </div>
+            </div>
+
+            <!-- Tarif Umum (Rp) -->
+            <div class="flex flex-col gap-1.5">
+              <label for="tarifUmum" class="font-label text-label-md text-on-surface">Tarif Umum (Rp) <span class="text-error">*</span></label>
+              <div class="flex items-center rounded border border-outline-strong bg-surface-card overflow-hidden focus-within:border-primary">
+                <span class="px-3 py-2 font-label text-label-md text-on-surface-muted bg-surface-subtle border-r border-outline-strong">Rp</span>
+                <input id="tarifUmum" type="number" value="150000" class="w-full border-0 px-3.5 py-2 font-body text-body-md text-on-surface tabular-nums focus:ring-0">
+              </div>
+            </div>
+
+            <!-- Status (Buka/Penuh/Ditutup) -->
+            <div class="flex flex-col gap-1.5">
+              <label for="statusTes" class="font-label text-label-md text-on-surface">Status Pendaftaran <span class="text-error">*</span></label>
+              <select id="statusTes" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+                <option value="Buka" selected>Buka</option>
+                <option value="Penuh">Penuh</option>
+                <option value="Ditutup">Ditutup</option>
+              </select>
+            </div>
+
+            <!-- Toggle Publikasi -->
+            <div class="flex flex-col justify-end gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Visibilitas Portal</span>
+              <div class="flex items-center justify-between rounded border border-outline bg-surface px-3.5 py-2">
+                <span id="publishLabel" class="font-body text-body-md text-on-surface">Publikasikan di halaman depan</span>
+                <button type="button" id="publishToggle" role="switch" aria-checked="true" aria-labelledby="publishLabel" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full bg-secondary-dark transition-colors">
+                  <span id="publishKnob" class="pointer-events-none inline-block h-5 w-5 translate-x-5 translate-y-0.5 rounded-full bg-surface-card shadow-sm transition-transform"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Upload Gambar Poster -->
+            <div class="col-span-2 flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Upload Gambar Poster / Banner Tes</span>
+              <label for="posterUpload" class="border border-dashed border-outline-strong rounded-md bg-surface p-gutter-lg flex items-center justify-between gap-gutter-md cursor-pointer hover:bg-surface-subtle">
+                <div class="flex items-center gap-gutter-md">
+                  <div class="w-11 h-11 rounded bg-primary-container text-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[24px]" aria-hidden="true">cloud_upload</span>
+                  </div>
+                  <div>
+                    <div id="posterFileName" class="font-label text-label-lg text-on-surface">Klik untuk unggah poster jadwal tes</div>
+                    <div class="font-body text-body-sm text-on-surface-muted">Format JPG, PNG, atau WebP • Maksimal 2 MB (Rekomendasi 1200×630 px)</div>
+                  </div>
+                </div>
+                <span class="px-3.5 py-1.5 rounded border border-outline-strong bg-surface-card text-primary font-label text-label-md shrink-0">Pilih Berkas</span>
+                <input id="posterUpload" type="file" accept="image/*" class="sr-only">
+              </label>
+            </div>
+
+            <!-- Syarat Peserta -->
+            <div class="col-span-2 flex flex-col gap-1.5">
+              <label for="syaratPeserta" class="font-label text-label-md text-on-surface">Syarat Peserta</label>
+              <textarea id="syaratPeserta" rows="3" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">1. Membawa Kartu Tanda Mahasiswa (KTM) aktif atau KTP asli saat hari pelaksanaan.
+2. Hadir 30 menit sebelum jadwal dimulai untuk proses verifikasi peserta.
+3. Membawa alat tulis (pensil 2B dan penghapus) untuk verifikasi lembar hadir.</textarea>
+            </div>
+
+            <!-- Deskripsi -->
+            <div class="col-span-2 flex flex-col gap-1.5">
+              <label for="deskripsiTes" class="font-label text-label-md text-on-surface">Deskripsi Lengkap</label>
+              <textarea id="deskripsiTes" rows="3" class="rounded border border-outline-strong bg-surface-card px-3.5 py-2 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">Sesi tes TOEFL Prediction resmi Unit Bahasa Perguruan Tinggi untuk keperluan persyaratan yudisium, beasiswa internal, dan pemetaan kemampuan bahasa Inggris akademik.</textarea>
+            </div>
+
+            <!-- Aksi Form -->
+            <div class="col-span-2 pt-gutter-md border-t border-outline flex items-center justify-end gap-gutter-md">
+              <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="px-5 py-2.5 rounded border border-outline-strong bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-lg">Batal</a>
+              <button type="submit" class="inline-flex items-center gap-2 px-6 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg cursor-pointer">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">save</span>
+                <span>Simpan Jadwal Tes</span>
+              </button>
+            </div>
+
+          </form>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const judulInput = document.getElementById('judulTes');
+    const slugInput = document.getElementById('slugTes');
+    const publishToggle = document.getElementById('publishToggle');
+    const publishKnob = document.getElementById('publishKnob');
+    const successAlert = document.getElementById('successAlert');
+    const closeSuccessAlert = document.getElementById('closeSuccessAlert');
+    const posterUpload = document.getElementById('posterUpload');
+    const posterFileName = document.getElementById('posterFileName');
+
+    judulInput.addEventListener('input', () => {
+      slugInput.value = judulInput.value
+        .toLowerCase()
+        .trim()
+        .replace(/[^a-z0-9\s-]/g, '')
+        .replace(/\s+/g, '-');
+    });
+
+    publishToggle.addEventListener('click', () => {
+      const checked = publishToggle.getAttribute('aria-checked') === 'true';
+      const next = !checked;
+      publishToggle.setAttribute('aria-checked', String(next));
+      publishToggle.classList.toggle('bg-secondary-dark', next);
+      publishToggle.classList.toggle('bg-outline-strong', !next);
+      publishKnob.classList.toggle('translate-x-5', next);
+      publishKnob.classList.toggle('translate-x-0.5', !next);
+    });
+
+    closeSuccessAlert.addEventListener('click', () => {
+      successAlert.hidden = true;
+    });
+
+    posterUpload.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (file) {
+        posterFileName.textContent = file.name;
+      }
+    });
+
+    document.getElementById('jadwalForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      successAlert.hidden = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+
+</body></html>

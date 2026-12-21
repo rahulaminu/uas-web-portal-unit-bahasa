@@ -1,0 +1,584 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Portal Resmi Unit Bahasa Perguruan Tinggi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F294A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001B3B',
+        'primary-hover': '#183152',
+        'teal': '#0D9488',
+        'on-teal': '#00201D',
+        'secondary-dark': '#006A61',
+        'on-secondary-dark': '#FFFFFF',
+        'teal-container': '#E6FAF7',
+        'on-teal-container': '#003732',
+        'amber': '#D97706',
+        'on-amber': '#0F172A',
+        'amber-container': '#FFEDE3',
+        'on-amber-container': '#4D2600',
+        'surface': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006A61',
+        'on-success': '#FFFFFF',
+        'warning': '#B56100',
+        'on-warning': '#060606',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-surface-card border-b border-outline">
+      <div class="max-w-[1240px] mx-auto px-page-margin h-[72px] flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-3 shrink-0">
+          <div class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-primary leading-tight" data-design-text-token="title-md">Unit Bahasa</span>
+            <span class="font-body text-label-md text-on-surface-muted leading-tight" data-design-text-token="label-md">Perguruan Tinggi</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1" data-design-text-token="label-lg">Beranda</a>
+          <a href="#profil" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Profil</a>
+          <a href="#program" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Program</a>
+          <a href="#fasilitas" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Fasilitas</a>
+          <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Jadwal Tes &amp; Tarif</a>
+          <a href="../berita-pengumuman/BeritaPengumuman.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1 transition-colors duration-state-change" data-design-text-token="label-lg">Informasi</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-surface-card text-primary border border-outline-strong hover:bg-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg">Masuk Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="bg-surface-card border-b border-outline">
+        <div class="max-w-[1240px] mx-auto px-page-margin py-section grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-6 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-teal-container text-on-teal-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Layanan Sertifikasi &amp; Pelatihan Bahasa Resmi</span>
+            </div>
+            <h1 class="font-display text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Pusat Sertifikasi &amp; Pengembangan Kompetensi Bahasa Kampus
+            </h1>
+            <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+              Penyelenggara resmi tes kemampuan bahasa TOEFL Prediction, TOEFL ITP, TOEIC, IELTS, dan UKBI Adaptif, serta program pelatihan akademik terstandar bagi sivitas akademika dan masyarakat umum.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Lihat Jadwal Tes &amp; Tarif</span>
+              </a>
+              <a href="#program" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-surface-card text-primary border border-outline-strong hover:bg-primary-container transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Jelajahi Program</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-span-6">
+            <div class="rounded-lg overflow-hidden border border-outline shadow-sm bg-surface-subtle">
+              <img src="images/image_1.png" alt="Gedung Pusat Unit Bahasa Perguruan Tinggi dengan suasana kampus modern" class="w-full h-[380px] object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Unggulan Modul Khusus: Jadwal Tes Bahasa & Tarif Terdekat -->
+      <section class="max-w-[1240px] mx-auto px-page-margin py-section">
+        <div class="flex items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-secondary-dark" data-design-text-token="label-md">MODUL KHUSUS PENDAFTARAN</span>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Jadwal Tes Bahasa &amp; Tarif Terdekat</h2>
+            <p class="font-body text-body-md text-on-surface-muted max-w-prose" data-design-text-token="body-md">
+              Pilih sesi tes yang tersedia, periksa sisa kuota secara langsung, dan bandingkan tarif internal mahasiswa maupun peserta umum.
+            </p>
+          </div>
+          <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" class="inline-flex items-center gap-gutter-sm px-5 py-2.5 rounded bg-surface-card text-primary border border-outline-strong hover:bg-primary-container font-label text-label-lg shrink-0 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Lihat Semua Jadwal</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Card 1: TOEFL Prediction -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-card border border-outline rounded-md shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-outline-strong transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">TOEFL Prediction</span>
+                  <h3 class="font-title text-title-lg text-on-surface mt-1" data-design-text-token="title-lg">TOEFL Prediction Gelombang I</h3>
+                </div>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-teal-container text-on-teal-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Buka</span>
+                </span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm font-body text-body-sm text-on-surface-muted">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">event</span>
+                  <span class="tabular-nums" data-design-text-token="body-sm">Senin, 12 Januari 2027 • 08.30 – 11.00 WIB</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="body-sm">Offline — Ruang CBT Lt. 2 Gedung Bahasa</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">group</span>
+                  <span class="tabular-nums" data-design-text-token="body-sm">Sisa kuota: <strong class="text-on-surface">18 dari 40 kursi</strong></span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-gutter-sm bg-surface p-gutter-md rounded border border-outline">
+                <div>
+                  <span class="block font-label text-label-sm text-on-surface-muted" data-design-text-token="label-sm">Tarif Mahasiswa</span>
+                  <span class="font-title text-title-md text-primary tabular-nums" data-design-text-token="title-md">Rp 75.000</span>
+                </div>
+                <div>
+                  <span class="block font-label text-label-sm text-on-surface-muted" data-design-text-token="label-sm">Tarif Umum</span>
+                  <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Rp 150.000</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-outline">
+              <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Lihat Detail &amp; Daftar</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 2: TOEFL ITP -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-card border border-outline rounded-md shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-outline-strong transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">TOEFL ITP Resmi ETS</span>
+                  <h3 class="font-title text-title-lg text-on-surface mt-1" data-design-text-token="title-lg">TOEFL ITP Digital Remote</h3>
+                </div>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-teal-container text-on-teal-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Buka</span>
+                </span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm font-body text-body-sm text-on-surface-muted">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">event</span>
+                  <span class="tabular-nums" data-design-text-token="body-sm">Kamis, 15 Januari 2027 • 09.00 – 11.30 WIB</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">laptop_mac</span>
+                  <span data-design-text-token="body-sm">Online — Pengawasan Zoom &amp; ETS Browser</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">group</span>
+                  <span class="tabular-nums" data-design-text-token="body-sm">Sisa kuota: <strong class="text-on-surface">9 dari 25 kursi</strong></span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-gutter-sm bg-surface p-gutter-md rounded border border-outline">
+                <div>
+                  <span class="block font-label text-label-sm text-on-surface-muted" data-design-text-token="label-sm">Tarif Mahasiswa</span>
+                  <span class="font-title text-title-md text-primary tabular-nums" data-design-text-token="title-md">Rp 550.000</span>
+                </div>
+                <div>
+                  <span class="block font-label text-label-sm text-on-surface-muted" data-design-text-token="label-sm">Tarif Umum</span>
+                  <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Rp 625.000</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-outline">
+              <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Lihat Detail &amp; Daftar</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 3: TOEIC -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-card border border-outline rounded-md shadow-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-outline-strong transition-colors duration-state-change">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">TOEIC Listening &amp; Reading</span>
+                  <h3 class="font-title text-title-lg text-on-surface mt-1" data-design-text-token="title-lg">TOEIC Sertifikasi Karier</h3>
+                </div>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-teal-container text-on-teal-container shrink-0">
+                  <span class="font-label text-label-md" data-design-text-token="label-md">Buka</span>
+                </span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm font-body text-body-sm text-on-surface-muted">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">event</span>
+                  <span class="tabular-nums" data-design-text-token="body-sm">Sabtu, 17 Januari 2027 • 08.00 – 10.30 WIB</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="body-sm">Offline — Lab Bahasa Multimedia 1</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">group</span>
+                  <span class="tabular-nums" data-design-text-token="body-sm">Sisa kuota: <strong class="text-on-surface">24 dari 40 kursi</strong></span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-gutter-sm bg-surface p-gutter-md rounded border border-outline">
+                <div>
+                  <span class="block font-label text-label-sm text-on-surface-muted" data-design-text-token="label-sm">Tarif Mahasiswa</span>
+                  <span class="font-title text-title-md text-primary tabular-nums" data-design-text-token="title-md">Rp 450.000</span>
+                </div>
+                <div>
+                  <span class="block font-label text-label-sm text-on-surface-muted" data-design-text-token="label-sm">Tarif Umum</span>
+                  <span class="font-title text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">Rp 575.000</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-outline">
+              <a href="../detail-jadwal-tes/DetailJadwalTes.html" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Lihat Detail &amp; Daftar</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Sambutan Kepala Unit Bahasa & Visi Misi -->
+      <section id="profil" class="bg-surface-card border-y border-outline py-section">
+        <div class="max-w-[1240px] mx-auto px-page-margin flex flex-col gap-section">
+
+          <!-- Sambutan Kepala Unit Bahasa -->
+          <div class="grid grid-cols-12 gap-gutter-xl items-center bg-surface border border-outline rounded-lg p-gutter-xl">
+            <div class="col-span-3 flex justify-center">
+              <img src="images/image_2.png" alt="Prof. Dr. Ratna Kusumawardhani, M.Pd., Kepala Unit Bahasa" class="w-48 h-48 rounded-full object-cover border-4 border-surface-card shadow-sm">
+            </div>
+            <div class="col-span-9 flex flex-col gap-gutter-md">
+              <span class="font-label text-label-md text-secondary-dark" data-design-text-token="label-md">SAMBUTAN KEPALA UNIT BAHASA</span>
+              <blockquote class="font-headline text-headline-sm text-on-surface text-pretty" data-design-text-token="headline-sm">
+                “Penguasaan bahasa internasional dan kemahiran berbahasa Indonesia yang baik merupakan fondasi utama daya saing lulusan di tingkat global. Kami berkomitmen menghadirkan layanan sertifikasi yang kredibel, transparan, dan mudah diakses oleh seluruh sivitas akademika.”
+              </blockquote>
+              <div>
+                <p class="font-title text-title-md text-primary" data-design-text-token="title-md">Prof. Dr. Ratna Kusumawardhani, M.Pd.</p>
+                <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">Kepala Unit Pelaksana Teknis (UPT) Bahasa Perguruan Tinggi</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visi & Misi 2 Kolom -->
+          <div class="grid grid-cols-2 gap-gutter-xl">
+            <div class="bg-surface-card border border-outline rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">visibility</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Visi Unit Bahasa</h3>
+              </div>
+              <p class="font-body text-body-lg text-on-surface-muted text-pretty" data-design-text-token="body-lg">
+                Menjadi pusat layanan pendidikan, pelatihan, dan sertifikasi bahasa berstandar internasional yang unggul, akuntabel, serta mendukung internasionalisasi tridarma perguruan tinggi pada tahun 2030.
+              </p>
+            </div>
+
+            <div class="bg-surface-card border border-outline rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-teal-container text-on-teal-container flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">flag</span>
+                </div>
+                <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Misi Strategis</h3>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface-muted">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-secondary-dark mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Menyelenggarakan tes standar bahasa (TOEFL, TOEIC, IELTS, UKBI) secara objektif dan terjadwal.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-secondary-dark mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Menyediakan pelatihan bahasa akademik dan persiapan sertifikasi bagi mahasiswa serta dosen.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-secondary-dark mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="body-md">Mendukung program studi dalam pemenuhan standar kelulusan dan publikasi ilmiah internasional.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Program Layanan Bahasa & Dukungan Program Studi -->
+      <section id="program" class="max-w-[1240px] mx-auto px-page-margin py-section">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <span class="font-label text-label-md text-secondary-dark" data-design-text-token="label-md">LAYANAN AKADEMIK</span>
+          <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Program Layanan Bahasa &amp; Dukungan Program Studi</h2>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-block self-start px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-label text-label-md" data-design-text-token="label-md">Pelatihan Persiapan Tes</span>
+              <h3 class="font-title text-title-lg text-on-surface mt-1" data-design-text-token="title-lg">Kursus Intensif TOEFL &amp; IELTS</h3>
+              <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Pendampingan strategi pengerjaan soal Listening, Structure, Reading, dan Academic Writing selama 16 pertemuan.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">Target: Mahasiswa S1/S2 &amp; Umum</span>
+            </div>
+          </article>
+
+          <article class="bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-block self-start px-2.5 py-1 rounded bg-teal-container text-on-teal-container font-label text-label-md" data-design-text-token="label-md">Dukungan Program Studi</span>
+              <h3 class="font-title text-title-lg text-on-surface mt-1" data-design-text-token="title-lg">Bahasa Inggris Akademik (EAP)</h3>
+              <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Program terintegrasi kurikulum fakultas untuk mendukung penyusunan abstrak, presentasi ilmiah, dan jurnal bereputasi.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">Target: Mahasiswa Baru &amp; Dosen</span>
+            </div>
+          </article>
+
+          <article class="bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-block self-start px-2.5 py-1 rounded bg-amber-container text-on-amber-container font-label text-label-md" data-design-text-token="label-md">Layanan Profesional</span>
+              <h3 class="font-title text-title-lg text-on-surface mt-1" data-design-text-token="title-lg">Penerjemahan &amp; Proofreading</h3>
+              <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Jasa penerjemahan dokumen resmi akademik, ijazah, transkrip, serta penyuntingan naskah artikel berbahasa Inggris.</p>
+            </div>
+            <div class="pt-gutter-sm border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-muted" data-design-text-token="label-md">Target: Dosen, Peneliti &amp; Alumni</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Berita & Pengumuman Terbaru -->
+      <section class="bg-surface-card border-y border-outline py-section">
+        <div class="max-w-[1240px] mx-auto px-page-margin">
+          <div class="flex items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-secondary-dark" data-design-text-token="label-md">INFORMASI KAMPUS</span>
+              <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Berita &amp; Pengumuman Terbaru</h2>
+            </div>
+            <a href="../berita-pengumuman/BeritaPengumuman.html" class="font-label text-label-lg text-primary hover:underline inline-flex items-center gap-1">
+              <span data-design-text-token="label-lg">Semua Informasi</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <a href="../berita-pengumuman/BeritaPengumuman.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface border border-outline rounded-md overflow-hidden hover:border-outline-strong transition-colors duration-state-change flex flex-col">
+              <img src="images/image_3.png" alt="Sosialisasi UKBI Adaptif" class="w-full h-44 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-amber-container text-on-amber-container font-label text-label-sm" data-design-text-token="label-sm">Pengumuman</span>
+                  <span class="font-body text-body-sm text-on-surface-muted tabular-nums" data-design-text-token="body-sm">18 Des 2026</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Pembukaan Pendaftaran UKBI Adaptif Syarat Yudisium Semester Genap</h3>
+                <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">Mahasiswa tingkat akhir diimbau mendaftar tes UKBI sebelum batas unggah berkas wisuda periode Februari.</p>
+              </div>
+            </a>
+
+            <a href="../berita-pengumuman/BeritaPengumuman.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface border border-outline rounded-md overflow-hidden hover:border-outline-strong transition-colors duration-state-change flex flex-col">
+              <img src="images/image_4.png" alt="Workshop Persiapan TOEFL ITP" class="w-full h-44 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Berita</span>
+                  <span class="font-body text-body-sm text-on-surface-muted tabular-nums" data-design-text-token="body-sm">14 Des 2026</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Unit Bahasa Gelar Klinik Strategi TOEFL ITP bagi 180 Mahasiswa Beasiswa</h3>
+                <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">Kegiatan intensif selama dua hari ini membekali peserta dengan teknik manajemen waktu sesi Reading dan Structure.</p>
+              </div>
+            </a>
+
+            <a href="../berita-pengumuman/BeritaPengumuman.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface border border-outline rounded-md overflow-hidden hover:border-outline-strong transition-colors duration-state-change flex flex-col">
+              <img src="images/image_5.png" alt="Layanan Konsultasi IELTS" class="w-full h-44 object-cover">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-amber-container text-on-amber-container font-label text-label-sm" data-design-text-token="label-sm">Pengumuman</span>
+                  <span class="font-body text-body-sm text-on-surface-muted tabular-nums" data-design-text-token="body-sm">10 Des 2026</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Penyesuaian Jam Operasional Layanan Legalisasi Sertifikat Akhir Tahun</h3>
+                <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">Loket pelayanan tatap muka tetap buka Senin–Jumat pukul 08.00–15.30 WIB selama masa libur perkuliahan.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fasilitas Unit Bahasa -->
+      <section id="fasilitas" class="max-w-[1240px] mx-auto px-page-margin py-section">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <span class="font-label text-label-md text-secondary-dark" data-design-text-token="label-md">SARANA &amp; PRASARANA</span>
+          <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Fasilitas Unit Bahasa</h2>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden flex flex-col">
+            <img src="images/image_6.png" alt="Laboratorium Bahasa Multimedia" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Lab Bahasa Multimedia</h3>
+              <span class="font-label text-label-md text-secondary-dark tabular-nums" data-design-text-token="label-md">Kapasitas: 40 kursi</span>
+              <p class="font-body text-body-md text-on-surface-muted mt-1" data-design-text-token="body-md">Perangkat audio-visual terisolasi untuk pelatihan menyimak dan kelas praktikum program studi.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden flex flex-col">
+            <img src="images/image_7.png" alt="Ruang Tes CBT" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Ruang Tes CBT</h3>
+              <span class="font-label text-label-md text-secondary-dark tabular-nums" data-design-text-token="label-md">Kapasitas: 40 bilik ujian</span>
+              <p class="font-body text-body-md text-on-surface-muted mt-1" data-design-text-token="body-md">Ruang ujian berbasis komputer dengan sekat akustik standar ETS untuk tes TOEFL, TOEIC, dan UKBI.</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden flex flex-col">
+            <img src="images/image_8.png" alt="Self-Access Center" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Self-Access Center (SAC)</h3>
+              <span class="font-label text-label-md text-secondary-dark tabular-nums" data-design-text-token="label-md">Kapasitas: 32 pengunjung</span>
+              <p class="font-body text-body-md text-on-surface-muted mt-1" data-design-text-token="body-md">Pojok belajar mandiri dengan koleksi buku referensi persiapan tes dan ruang diskusi kelompok kecil.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-on-primary">
+      <div class="max-w-[1240px] mx-auto px-page-margin py-section">
+        <div class="grid grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-primary-hover">
+          <div class="col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded bg-surface-card text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+              </div>
+              <div>
+                <span class="block font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Unit Bahasa Perguruan Tinggi</span>
+                <span class="block font-body text-body-sm text-primary-container" data-design-text-token="body-sm">UPT Pusat Bahasa &amp; Sertifikasi Akademik</span>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-primary-container max-w-prose" data-design-text-token="body-md">
+              Gedung Pusat Bahasa Lt. 1–3, Kompleks Kampus Terpadu Jl. Pendidikan Raya No. 12, Yogyakarta 55281.
+            </p>
+          </div>
+
+          <div class="col-span-3 flex flex-col gap-gutter-sm">
+            <h4 class="font-title text-title-md text-on-primary mb-1" data-design-text-token="title-md">Tautan Cepat</h4>
+            <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" class="font-body text-body-md text-primary-container hover:text-on-primary">Jadwal Tes &amp; Info Tarif</a>
+            <a href="#program" class="font-body text-body-md text-primary-container hover:text-on-primary">Program Layanan Bahasa</a>
+            <a href="#fasilitas" class="font-body text-body-md text-primary-container hover:text-on-primary">Fasilitas &amp; Ruang CBT</a>
+            <a href="../berita-pengumuman/BeritaPengumuman.html" class="font-body text-body-md text-primary-container hover:text-on-primary">Berita &amp; Pengumuman</a>
+          </div>
+
+          <div class="col-span-4 flex flex-col gap-gutter-sm">
+            <h4 class="font-title text-title-md text-on-primary mb-1" data-design-text-token="title-md">Jam Operasional &amp; Kontak</h4>
+            <p class="font-body text-body-md text-primary-container tabular-nums" data-design-text-token="body-md">Senin – Jumat: 08.00 – 16.00 WIB</p>
+            <p class="font-body text-body-md text-primary-container" data-design-text-token="body-md">Email: unitbahasa@kampus.ac.id</p>
+            <p class="font-body text-body-md text-primary-container tabular-nums" data-design-text-token="body-md">Telepon: (0274) 550-2190</p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex items-center justify-between font-body text-body-sm text-primary-container">
+          <span data-design-text-token="body-sm">© 2027 Unit Bahasa Perguruan Tinggi. Seluruh hak cipta dilindungi.</span>
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="hover:text-on-primary underline" data-design-text-token="body-sm">Portal Pengelola Admin</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

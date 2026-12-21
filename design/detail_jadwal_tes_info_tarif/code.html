@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Jadwal Tes &amp; Info Tarif — Portal Resmi Unit Bahasa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F294A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001B3B',
+        'primary-hover': '#183152',
+        'teal': '#0D9488',
+        'on-teal': '#00201D',
+        'secondary-dark': '#006A61',
+        'on-secondary-dark': '#FFFFFF',
+        'teal-container': '#E6FAF7',
+        'on-teal-container': '#003732',
+        'amber': '#D97706',
+        'on-amber': '#0F172A',
+        'amber-container': '#FFEDE3',
+        'on-amber-container': '#4D2600',
+        'surface': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006A61',
+        'on-success': '#FFFFFF',
+        'warning': '#B56100',
+        'on-warning': '#060606',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-surface-card border-b border-outline">
+      <div class="max-w-[1240px] mx-auto px-page-margin h-[72px] flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-3 shrink-0">
+          <div class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-primary leading-tight">Unit Bahasa</span>
+            <span class="font-body text-label-md text-on-surface-muted leading-tight">Perguruan Tinggi</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Beranda</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#profil" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Profil</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#program" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Program</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#fasilitas" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Fasilitas</a>
+          <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">Jadwal Tes &amp; Tarif</a>
+          <a href="../berita-pengumuman/BeritaPengumuman.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Informasi</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-surface-card text-primary border border-outline-strong hover:bg-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+            <span>Masuk Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1240px] w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumb & Header Judul Tes -->
+      <section class="flex flex-col gap-gutter-md">
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 font-body text-body-sm text-on-surface-muted">
+          <a href="../beranda-desktop/BerandaDesktop.html" class="hover:text-primary">Beranda</a>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+          <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" class="hover:text-primary">Jadwal Tes &amp; Tarif</a>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+          <span class="text-on-surface font-label text-label-md">TOEFL Prediction Gelombang I</span>
+        </nav>
+
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-label text-label-md">TOEFL Prediction</span>
+              <span class="px-2.5 py-1 rounded-full bg-teal-container text-on-teal-container font-label text-label-md">Pendaftaran Buka</span>
+            </div>
+            <h1 class="font-headline text-headline-lg text-on-surface mt-1">TOEFL Prediction Gelombang I — Januari 2027</h1>
+          </div>
+          <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" class="inline-flex items-center gap-2 px-4 py-2 rounded border border-outline-strong bg-surface-card text-primary hover:bg-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span>Kembali ke Daftar Jadwal</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Grid 12 Kolom: Rincian + Syarat (7 kol) & Kartu Perbandingan Tarif (5 kol) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Kolom Kiri -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+          <!-- Kartu Rincian Jadwal -->
+          <section class="bg-surface-card border border-outline rounded-md shadow-sm p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-on-surface">Rincian Pelaksanaan Tes</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+              <div class="flex items-start gap-3 p-gutter-md rounded bg-surface border border-outline">
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">event</span>
+                <div>
+                  <span class="block font-label text-label-md text-on-surface-muted">Tanggal Pelaksanaan</span>
+                  <span class="font-title text-title-md text-on-surface tabular-nums">Senin, 12 Januari 2027</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-gutter-md rounded bg-surface border border-outline">
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">schedule</span>
+                <div>
+                  <span class="block font-label text-label-md text-on-surface-muted">Waktu Ujian</span>
+                  <span class="font-title text-title-md text-on-surface tabular-nums">08.30 – 11.00 WIB</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-gutter-md rounded bg-surface border border-outline">
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">location_on</span>
+                <div>
+                  <span class="block font-label text-label-md text-on-surface-muted">Mode &amp; Lokasi</span>
+                  <span class="font-title text-title-md text-on-surface">Offline — Ruang CBT Lt. 2</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-gutter-md rounded bg-surface border border-outline">
+                <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">group</span>
+                <div>
+                  <span class="block font-label text-label-md text-on-surface-muted">Ketersediaan Kuota</span>
+                  <span class="font-title text-title-md text-secondary-dark tabular-nums">18 dari 40 kursi tersedia</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Deskripsi Lengkap -->
+          <section class="bg-surface-card border border-outline rounded-md shadow-sm p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-on-surface">Deskripsi Lengkap</h2>
+            <p class="font-body text-body-md text-on-surface-muted text-pretty">
+              Tes TOEFL Prediction merupakan uji kemampuan bahasa Inggris berbasis standar TOEFL ITP yang diselenggarakan secara resmi oleh Unit Bahasa Perguruan Tinggi. Sertifikat hasil tes berlaku untuk syarat yudisium, pendaftaran wisuda, seleksi beasiswa internal kampus, serta evaluasi kemampuan akademik.
+            </p>
+            <p class="font-body text-body-md text-on-surface-muted text-pretty">
+              Ujian dilaksanakan menggunakan sistem Computer-Based Testing (CBT) dengan tiga bagian utama: Listening Comprehension (50 soal), Structure and Written Expression (40 soal), dan Reading Comprehension (50 soal). Sertifikat dapat diambil maksimal 3 hari kerja setelah pelaksanaan tes.
+            </p>
+          </section>
+
+          <!-- Syarat Peserta & Ketentuan Pembayaran -->
+          <section class="bg-surface-card border border-outline rounded-md shadow-sm p-gutter-xl grid grid-cols-1 sm:grid-cols-2 gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-title text-title-lg text-on-surface">Syarat Peserta</h2>
+              <ul class="flex flex-col gap-2 font-body text-body-md text-on-surface-muted">
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-secondary-dark mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Membawa Kartu Tanda Mahasiswa (KTM) aktif untuk tarif internal, atau KTP/SIM untuk peserta umum.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-secondary-dark mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Hadir di Ruang CBT minimal 30 menit sebelum tes dimulai.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-secondary-dark mt-0.5 shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Mengenakan pakaian rapi dan bersepatu.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-title text-title-lg text-on-surface">Ketentuan Pembayaran</h2>
+              <ul class="flex flex-col gap-2 font-body text-body-md text-on-surface-muted">
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-0.5 shrink-0" aria-hidden="true">info</span>
+                  <span>Pembayaran melalui Virtual Account Bank Mitra maksimal 1x24 jam setelah mendaftar.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="material-symbols-outlined text-[18px] text-primary mt-0.5 shrink-0" aria-hidden="true">info</span>
+                  <span>Biaya pendaftaran yang sudah dibayarkan tidak dapat dikembalikan, namun dapat dijadwalkan ulang H-3.</span>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Kolom Kanan: Perbandingan Tarif & CTA Daftar Sekarang -->
+        <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="bg-surface-card border border-outline rounded-md shadow-sm p-gutter-xl flex flex-col gap-gutter-lg">
+            <div>
+              <span class="font-label text-label-md text-secondary-dark">INFORMASI TARIF RESMI</span>
+              <h2 class="font-headline text-headline-sm text-on-surface mt-1">Perbandingan Kategori Tarif</h2>
+            </div>
+
+            <!-- Tarif Internal -->
+            <div class="p-gutter-lg rounded-md bg-primary-container border border-outline flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-title text-title-md text-on-primary-container">Tarif Internal</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-surface-card text-primary border border-outline-strong font-label text-label-sm">Mahasiswa / Dosen</span>
+              </div>
+              <p class="font-display text-headline-lg text-primary tabular-nums">Rp 75.000</p>
+              <p class="font-body text-body-sm text-on-primary-container">Berlaku bagi mahasiswa aktif D3/S1/S2/S3 dan dosen tetap dengan melampirkan NIM/NIDN.</p>
+            </div>
+
+            <!-- Tarif Eksternal -->
+            <div class="p-gutter-lg rounded-md bg-surface border border-outline flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-on-surface">Tarif Eksternal</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-surface-subtle text-on-surface-muted font-label text-label-sm">Peserta Umum</span>
+              </div>
+              <p class="font-display text-headline-lg text-on-surface tabular-nums">Rp 150.000</p>
+              <p class="font-body text-body-sm text-on-surface-muted">Berlaku bagi alumni, pelamar kerja, mahasiswa luar kampus, dan masyarakat umum.</p>
+            </div>
+
+            <button id="registerBtn" type="button" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">how_to_reg</span>
+              <span>Daftar Sekarang</span>
+            </button>
+
+            <div id="registerNotice" hidden class="p-gutter-md rounded bg-teal-container text-on-teal-container font-body text-body-sm">
+              Formulir pendaftaran peserta telah dibuka. Siapkan KTM/KTP Anda untuk melanjutkan verifikasi kode Virtual Account.
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+    </main>
+
+    <footer class="bg-primary text-on-primary">
+      <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-xl flex items-center justify-between font-body text-body-sm text-primary-container">
+        <span>© 2027 Unit Bahasa Perguruan Tinggi. Gedung Pusat Bahasa Lt. 1–3.</span>
+        <span>unitbahasa@kampus.ac.id • (0274) 550-2190</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('registerBtn');
+      var notice = document.getElementById('registerNotice');
+      if (btn && notice) {
+        btn.addEventListener('click', function () {
+          notice.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

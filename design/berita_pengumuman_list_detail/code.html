@@ -1,0 +1,275 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berita &amp; Pengumuman — Portal Resmi Unit Bahasa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F294A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001B3B',
+        'primary-hover': '#183152',
+        'teal': '#0D9488',
+        'on-teal': '#00201D',
+        'secondary-dark': '#006A61',
+        'on-secondary-dark': '#FFFFFF',
+        'teal-container': '#E6FAF7',
+        'on-teal-container': '#003732',
+        'amber': '#D97706',
+        'on-amber': '#0F172A',
+        'amber-container': '#FFEDE3',
+        'on-amber-container': '#4D2600',
+        'surface': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006A61',
+        'on-success': '#FFFFFF',
+        'warning': '#B56100',
+        'on-warning': '#060606',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-surface-card border-b border-outline">
+      <div class="max-w-[1240px] mx-auto px-page-margin h-[72px] flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-3 shrink-0">
+          <div class="w-10 h-10 rounded bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-primary leading-tight">Unit Bahasa</span>
+            <span class="font-body text-label-md text-on-surface-muted leading-tight">Perguruan Tinggi</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Beranda</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#profil" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Profil</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#program" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Program</a>
+          <a href="../beranda-desktop/BerandaDesktop.html#fasilitas" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Fasilitas</a>
+          <a href="../jadwal-tes-desktop/JadwalTesDesktop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary py-1">Jadwal Tes &amp; Tarif</a>
+          <a href="../berita-pengumuman/BeritaPengumuman.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">Informasi</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-surface-card text-primary border border-outline-strong hover:bg-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+            <span>Masuk Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1240px] w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Header Halaman -->
+      <section class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-secondary-dark">INFORMASI RESMI</span>
+        <h1 class="font-headline text-headline-lg text-on-surface">Berita &amp; Pengumuman</h1>
+        <p class="font-body text-body-lg text-on-surface-muted max-w-prose">
+          Informasi terkini mengenai jadwal sertifikasi, pengumuman yudisium bahasa, serta kegiatan pelatihan di lingkungan Unit Bahasa.
+        </p>
+      </section>
+
+      <!-- Filter Kategori + Kolom Pencarian -->
+      <section class="bg-surface-card border border-outline rounded-md p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter Kategori">
+          <button type="button" data-cat="Semua" class="cat-btn px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md cursor-pointer">Semua</button>
+          <button type="button" data-cat="Berita" class="cat-btn px-4 py-2 rounded bg-surface text-on-surface-muted hover:bg-surface-subtle font-label text-label-md cursor-pointer">Berita</button>
+          <button type="button" data-cat="Pengumuman" class="cat-btn px-4 py-2 rounded bg-surface text-on-surface-muted hover:bg-surface-subtle font-label text-label-md cursor-pointer">Pengumuman</button>
+        </div>
+
+        <div class="relative flex items-center w-full md:w-80">
+          <span class="material-symbols-outlined absolute left-3 text-on-surface-muted text-[20px] pointer-events-none" aria-hidden="true">search</span>
+          <input id="newsSearch" type="search" placeholder="Cari judul berita atau pengumuman..." class="w-full rounded border border-outline-strong bg-surface-card pl-10 pr-3.5 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary">
+        </div>
+      </section>
+
+      <!-- Grid Kartu Artikel (3 kolom desktop, 1 kolom mobile) -->
+      <section id="newsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <article data-category="Pengumuman" class="news-card h-full bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="images/image_1.png" alt="Sosialisasi UKBI Adaptif" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-container text-on-amber-container font-label text-label-sm">Pengumuman</span>
+                <span class="font-body text-body-sm text-on-surface-muted tabular-nums">18 Des 2026</span>
+              </div>
+              <h2 class="font-title text-title-lg text-on-surface">Pembukaan Pendaftaran UKBI Adaptif Syarat Yudisium Semester Genap</h2>
+              <p class="font-body text-body-md text-on-surface-muted">Mahasiswa tingkat akhir diimbau mendaftar tes UKBI sebelum batas unggah berkas wisuda periode Februari 2027.</p>
+            </div>
+          </div>
+          <div class="px-gutter-lg pb-gutter-lg">
+            <button type="button" class="read-more-btn font-label text-label-lg text-primary hover:underline inline-flex items-center gap-1 cursor-pointer">
+              <span>Baca Selengkapnya</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </article>
+
+        <article data-category="Berita" class="news-card h-full bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="images/image_2.png" alt="Klinik Strategi TOEFL ITP" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Berita</span>
+                <span class="font-body text-body-sm text-on-surface-muted tabular-nums">14 Des 2026</span>
+              </div>
+              <h2 class="font-title text-title-lg text-on-surface">Unit Bahasa Gelar Klinik Strategi TOEFL ITP bagi 180 Mahasiswa Beasiswa</h2>
+              <p class="font-body text-body-md text-on-surface-muted">Kegiatan intensif dua hari membekali peserta teknik manajemen waktu untuk sesi Listening, Structure, dan Reading.</p>
+            </div>
+          </div>
+          <div class="px-gutter-lg pb-gutter-lg">
+            <button type="button" class="read-more-btn font-label text-label-lg text-primary hover:underline inline-flex items-center gap-1 cursor-pointer">
+              <span>Baca Selengkapnya</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </article>
+
+        <article data-category="Pengumuman" class="news-card h-full bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="images/image_3.png" alt="Jam Operasional Akhir Tahun" class="w-full h-48 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-container text-on-amber-container font-label text-label-sm">Pengumuman</span>
+                <span class="font-body text-body-sm text-on-surface-muted tabular-nums">10 Des 2026</span>
+              </div>
+              <h2 class="font-title text-title-lg text-on-surface">Penyesuaian Jam Operasional Layanan Legalisasi Sertifikat Akhir Tahun</h2>
+              <p class="font-body text-body-md text-on-surface-muted">Loket pelayanan tatap muka tetap beroperasi Senin–Jumat pukul 08.00–15.30 WIB selama masa libur semester.</p>
+            </div>
+          </div>
+          <div class="px-gutter-lg pb-gutter-lg">
+            <button type="button" class="read-more-btn font-label text-label-lg text-primary hover:underline inline-flex items-center gap-1 cursor-pointer">
+              <span>Baca Selengkapnya</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Detail Artikel Terpilih (Tampilan Detail) -->
+      <section id="articleDetail" class="bg-surface-card border border-outline rounded-md shadow-sm p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-outline pb-gutter-md">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 rounded-full bg-amber-container text-on-amber-container font-label text-label-md">Pengumuman</span>
+            <span class="font-body text-body-sm text-on-surface-muted tabular-nums">Diterbitkan: 18 Desember 2026 • Oleh Admin Unit Bahasa</span>
+          </div>
+          <span class="font-label text-label-md text-secondary-dark">Pratinjau Detail Artikel</span>
+        </div>
+        <h2 class="font-headline text-headline-md text-on-surface">Pembukaan Pendaftaran UKBI Adaptif Syarat Yudisium Semester Genap</h2>
+        <p class="font-body text-body-lg text-on-surface-muted max-w-prose">
+          Sehubungan dengan agenda yudisium dan wisuda periode Februari 2027, Unit Bahasa Perguruan Tinggi membuka pendaftaran Uji Kemahiran Berbahasa Indonesia (UKBI) Adaptif gelombang I dan II. Seluruh mahasiswa program sarjana dan pascasarjana yang belum memenuhi skor minimal kelulusan diharapkan segera memilih jadwal melalui modul Jadwal Tes Bahasa &amp; Info Tarif.
+        </p>
+        <p class="font-body text-body-md text-on-surface-muted max-w-prose">
+          Peserta wajib membawa Kartu Tanda Mahasiswa (KTM) asli serta bukti pembayaran Virtual Account yang telah terverifikasi sistem. Hasil uji dapat diunduh secara digital melalui portal akademik 2x24 jam setelah sesi ujian berakhir.
+        </p>
+      </section>
+
+      <!-- Paginasi -->
+      <div class="flex items-center justify-between pt-gutter-sm">
+        <span class="font-body text-body-sm text-on-surface-muted tabular-nums">Menampilkan 1–3 dari 12 artikel</span>
+        <nav aria-label="Paginasi" class="flex items-center gap-1.5">
+          <button type="button" disabled class="px-3 py-1.5 rounded border border-outline bg-surface-card text-on-surface-muted font-label text-label-md">Sebelumnya</button>
+          <button type="button" class="px-3 py-1.5 rounded bg-primary text-on-primary font-label text-label-md tabular-nums">1</button>
+          <button type="button" class="px-3 py-1.5 rounded border border-outline bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-md tabular-nums">2</button>
+          <button type="button" class="px-3 py-1.5 rounded border border-outline bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-md">Berikutnya</button>
+        </nav>
+      </div>
+
+    </main>
+
+    <footer class="bg-primary text-on-primary">
+      <div class="max-w-[1240px] mx-auto px-page-margin py-gutter-xl flex items-center justify-between font-body text-body-sm text-primary-container">
+        <span>© 2027 Unit Bahasa Perguruan Tinggi. Gedung Pusat Bahasa Lt. 1–3.</span>
+        <span>unitbahasa@kampus.ac.id • (0274) 550-2190</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

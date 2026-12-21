@@ -1,0 +1,370 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manajemen Pengguna — Panel Admin Unit Bahasa</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F294A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#001B3B',
+        'primary-hover': '#183152',
+        'teal': '#0D9488',
+        'on-teal': '#00201D',
+        'secondary-dark': '#006A61',
+        'on-secondary-dark': '#FFFFFF',
+        'teal-container': '#E6FAF7',
+        'on-teal-container': '#003732',
+        'amber': '#D97706',
+        'on-amber': '#0F172A',
+        'amber-container': '#FFEDE3',
+        'on-amber-container': '#4D2600',
+        'surface': '#F8FAFC',
+        'surface-card': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-muted': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#006A61',
+        'on-success': '#FFFFFF',
+        'warning': '#B56100',
+        'on-warning': '#060606',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sidebar Kiri Navy Gelap (#0F294A) -->
+    <aside class="w-64 shrink-0 bg-primary text-on-primary flex flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded bg-surface-card text-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-primary leading-tight">Unit Bahasa</span>
+            <span class="font-body text-label-sm text-primary-container leading-tight">Panel Pengelola</span>
+          </div>
+        </a>
+
+        <nav aria-label="Menu Admin" class="flex flex-col gap-1.5">
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="../admin-crud-desktop/AdminCrudDesktop.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+            <span>Jadwal Tes &amp; Tarif</span>
+          </a>
+          <a href="../berita-pengumuman/BeritaPengumuman.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">newspaper</span>
+            <span>Berita &amp; Pengumuman</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span>Program</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">meeting_room</span>
+            <span>Fasilitas</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-primary-hover font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span>Pengaturan Situs</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded bg-secondary-dark text-on-secondary-dark font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_accounts</span>
+            <span>Manajemen Pengguna</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-primary-hover">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-2 font-label text-label-md text-primary-container hover:text-on-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+          <span>Lihat Portal Publik</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Topbar Admin -->
+      <header class="h-[68px] bg-surface-card border-b border-outline px-gutter-xl flex items-center justify-between">
+        <h1 class="font-headline text-title-lg text-on-surface">Manajemen Pengguna</h1>
+        <div class="flex items-center gap-gutter-md">
+          <div class="flex items-center gap-2.5">
+            <span class="font-label text-label-lg text-on-surface">Dr. Hendra Wijaya</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Admin</span>
+          </div>
+          <a href="../beranda-desktop/BerandaDesktop.html" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded border border-outline-strong bg-surface-card text-on-surface hover:bg-surface-subtle font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span>Logout</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Ringkasan Singkat Role -->
+        <section class="grid grid-cols-3 gap-gutter-lg">
+          <div class="bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-muted">Total Pengguna Terdaftar</span>
+            <span class="font-headline text-headline-lg text-primary tabular-nums">5</span>
+            <span class="font-body text-body-sm text-on-surface-muted">Akun pengelola aktif</span>
+          </div>
+          <div class="bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-muted">Administrator</span>
+            <span class="font-headline text-headline-lg text-primary tabular-nums">2</span>
+            <span class="font-body text-body-sm text-on-surface-muted">Akses penuh sistem &amp; pengguna</span>
+          </div>
+          <div class="bg-surface-card border border-outline rounded-md p-gutter-lg flex flex-col gap-1">
+            <span class="font-label text-label-md text-on-surface-muted">Editor Konten</span>
+            <span class="font-headline text-headline-lg text-secondary-dark tabular-nums">3</span>
+            <span class="font-body text-body-sm text-on-surface-muted">Kelola jadwal, berita &amp; program</span>
+          </div>
+        </section>
+
+        <!-- Action Bar + Tabel Pengguna -->
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="relative flex items-center w-80">
+                <span class="material-symbols-outlined absolute left-3 text-on-surface-muted text-[20px] pointer-events-none" aria-hidden="true">search</span>
+                <input id="searchUser" type="search" placeholder="Cari nama atau email pengguna..." class="w-full rounded border border-outline-strong bg-surface-card pl-10 pr-3.5 py-2 font-body text-body-md text-on-surface">
+              </div>
+              <select id="filterRole" aria-label="Filter Role" class="rounded border border-outline-strong bg-surface-card pl-3.5 pr-9 py-2 font-body text-body-md text-on-surface">
+                <option value="all">Semua Role</option>
+                <option value="Admin">Admin</option>
+                <option value="Editor">Editor</option>
+              </select>
+            </div>
+            <button type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg cursor-pointer">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_add</span>
+              <span>+ Tambah Pengguna</span>
+            </button>
+          </div>
+
+          <div class="bg-surface-card border border-outline rounded-md shadow-sm overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface border-b border-outline">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-muted">Nama</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-muted">Email</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-muted">Role</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-muted">Tanggal Dibuat</th>
+                  <th scope="col" class="px-gutter-md py-3 font-label text-label-md text-on-surface-muted text-right">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="userTableBody" class="divide-y divide-outline">
+                <tr class="hover:bg-surface" data-name="Dr. Hendra Wijaya" data-email="hendra.wijaya@kampus.ac.id" data-role="Admin">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label text-label-md shrink-0">HW</div>
+                      <span class="font-title text-title-md text-on-surface">Dr. Hendra Wijaya</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">hendra.wijaya@kampus.ac.id</td>
+                  <td class="px-gutter-md py-3.5">
+                    <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-md">Admin</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 tabular-nums font-body text-body-md text-on-surface-muted">12 Agu 2025</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="px-3 py-1.5 rounded border border-outline-strong bg-surface-card text-primary hover:bg-primary-container font-label text-label-md cursor-pointer">Edit</button>
+                      <button type="button" class="px-3 py-1.5 rounded bg-error-container text-on-error-container hover:bg-error hover:text-on-error font-label text-label-md cursor-pointer">Hapus</button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface" data-name="Prof. Dr. Ratna Kusumawardhani" data-email="ratna.k@kampus.ac.id" data-role="Admin">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label text-label-md shrink-0">RK</div>
+                      <span class="font-title text-title-md text-on-surface">Prof. Dr. Ratna Kusumawardhani</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">ratna.k@kampus.ac.id</td>
+                  <td class="px-gutter-md py-3.5">
+                    <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-md">Admin</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 tabular-nums font-body text-body-md text-on-surface-muted">15 Agu 2025</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="px-3 py-1.5 rounded border border-outline-strong bg-surface-card text-primary hover:bg-primary-container font-label text-label-md cursor-pointer">Edit</button>
+                      <button type="button" class="px-3 py-1.5 rounded bg-error-container text-on-error-container hover:bg-error hover:text-on-error font-label text-label-md cursor-pointer">Hapus</button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface" data-name="Siti Rahmawati, M.Hum." data-email="siti.rahmawati@kampus.ac.id" data-role="Editor">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-full bg-teal-container text-on-teal-container flex items-center justify-center font-label text-label-md shrink-0">SR</div>
+                      <span class="font-title text-title-md text-on-surface">Siti Rahmawati, M.Hum.</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">siti.rahmawati@kampus.ac.id</td>
+                  <td class="px-gutter-md py-3.5">
+                    <span class="px-2.5 py-0.5 rounded-full bg-teal-container text-on-teal-container font-label text-label-md">Editor</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 tabular-nums font-body text-body-md text-on-surface-muted">03 Nov 2025</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="px-3 py-1.5 rounded border border-outline-strong bg-surface-card text-primary hover:bg-primary-container font-label text-label-md cursor-pointer">Edit</button>
+                      <button type="button" class="px-3 py-1.5 rounded bg-error-container text-on-error-container hover:bg-error hover:text-on-error font-label text-label-md cursor-pointer">Hapus</button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface" data-name="Budi Santoso, S.Kom." data-email="budi.santoso@kampus.ac.id" data-role="Editor">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-full bg-teal-container text-on-teal-container flex items-center justify-center font-label text-label-md shrink-0">BS</div>
+                      <span class="font-title text-title-md text-on-surface">Budi Santoso, S.Kom.</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">budi.santoso@kampus.ac.id</td>
+                  <td class="px-gutter-md py-3.5">
+                    <span class="px-2.5 py-0.5 rounded-full bg-teal-container text-on-teal-container font-label text-label-md">Editor</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 tabular-nums font-body text-body-md text-on-surface-muted">18 Feb 2026</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="px-3 py-1.5 rounded border border-outline-strong bg-surface-card text-primary hover:bg-primary-container font-label text-label-md cursor-pointer">Edit</button>
+                      <button type="button" class="px-3 py-1.5 rounded bg-error-container text-on-error-container hover:bg-error hover:text-on-error font-label text-label-md cursor-pointer">Hapus</button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-surface" data-name="Nadia Putri, S.Pd." data-email="nadia.putri@kampus.ac.id" data-role="Editor">
+                  <td class="px-gutter-md py-3.5">
+                    <div class="flex items-center gap-3">
+                      <div class="w-9 h-9 rounded-full bg-teal-container text-on-teal-container flex items-center justify-center font-label text-label-md shrink-0">NP</div>
+                      <span class="font-title text-title-md text-on-surface">Nadia Putri, S.Pd.</span>
+                    </div>
+                  </td>
+                  <td class="px-gutter-md py-3.5 font-body text-body-md text-on-surface">nadia.putri@kampus.ac.id</td>
+                  <td class="px-gutter-md py-3.5">
+                    <span class="px-2.5 py-0.5 rounded-full bg-teal-container text-on-teal-container font-label text-label-md">Editor</span>
+                  </td>
+                  <td class="px-gutter-md py-3.5 tabular-nums font-body text-body-md text-on-surface-muted">04 Sep 2026</td>
+                  <td class="px-gutter-md py-3.5 text-right">
+                    <div class="inline-flex items-center gap-2">
+                      <button type="button" class="px-3 py-1.5 rounded border border-outline-strong bg-surface-card text-primary hover:bg-primary-container font-label text-label-md cursor-pointer">Edit</button>
+                      <button type="button" class="px-3 py-1.5 rounded bg-error-container text-on-error-container hover:bg-error hover:text-on-error font-label text-label-md cursor-pointer">Hapus</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const searchUser = document.getElementById('searchUser');
+    const filterRole = document.getElementById('filterRole');
+    const userRows = Array.from(document.querySelectorAll('#userTableBody tr'));
+
+    function filterUsers() {
+      const q = searchUser.value.toLowerCase().trim();
+      const role = filterRole.value;
+      userRows.forEach((row) => {
+        const name = row.dataset.name.toLowerCase();
+        const email = row.dataset.email.toLowerCase();
+        const rowRole = row.dataset.role;
+        const matchQuery = !q || name.includes(q) || email.includes(q);
+        const matchRole = role === 'all' || rowRole === role;
+        row.hidden = !(matchQuery && matchRole);
+      });
+    }
+
+    searchUser.addEventListener('input', filterUsers);
+    filterRole.addEventListener('change', filterUsers);
+  </script>
+
+
+</body></html>
