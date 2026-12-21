@@ -1,5 +1,13 @@
 <?php
 
+use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\FacilityController as AdminFacilityController;
+use App\Http\Controllers\Admin\PostController as AdminPostController;
+use App\Http\Controllers\Admin\ProgramController as AdminProgramController;
+use App\Http\Controllers\Admin\ScheduleController as AdminScheduleController;
+use App\Http\Controllers\Admin\SettingController;
+use App\Http\Controllers\Admin\UserController;
+use App\Http\Controllers\AuthController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\PostController;
@@ -19,3 +27,42 @@ Route::get('/informasi/{slug}', [PostController::class, 'show'])->name('posts.sh
 
 Route::get('/program', [ProgramController::class, 'index'])->name('programs.index');
 Route::get('/program/{slug}', [ProgramController::class, 'show'])->name('programs.show');
+
+Route::middleware('guest')->group(function () {
+    Route::get('/login', [AuthController::class, 'create'])->name('login');
+    Route::post('/login', [AuthController::class, 'store'])->name('login.store');
+});
+
+Route::middleware('auth')->group(function () {
+    Route::post('/logout', [AuthController::class, 'destroy'])->name('logout');
+
+    Route::prefix('admin')->name('admin.')->group(function () {
+        Route::redirect('/', '/admin/dashboard')->name('home');
+        Route::get('/dashboard', DashboardController::class)->name('dashboard');
+
+        Route::resource('jadwal-tes', AdminScheduleController::class)
+            ->parameters(['jadwal-tes' => 'languageTest'])
+            ->names('schedules');
+
+        Route::resource('informasi', AdminPostController::class)
+            ->parameters(['informasi' => 'post'])
+            ->names('posts');
+
+        Route::resource('program', AdminProgramController::class)
+            ->parameters(['program' => 'program'])
+            ->names('programs');
+
+        Route::resource('fasilitas', AdminFacilityController::class)
+            ->parameters(['fasilitas' => 'facility'])
+            ->names('facilities');
+
+        Route::middleware('role:admin')->group(function () {
+            Route::get('/pengaturan', [SettingController::class, 'edit'])->name('settings.edit');
+            Route::put('/pengaturan', [SettingController::class, 'update'])->name('settings.update');
+
+            Route::resource('pengguna', UserController::class)
+                ->parameters(['pengguna' => 'user'])
+                ->names('users');
+        });
+    });
+});

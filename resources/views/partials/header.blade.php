@@ -32,7 +32,7 @@
         </nav>
 
         <div class="flex shrink-0 items-center gap-2">
-            <a href="{{ url('/admin') }}"
+            <a href="{{ route('admin.dashboard') }}"
                class="hidden items-center justify-center gap-2 rounded-lg border border-outline-strong bg-surface-card px-4 py-2 font-label text-label-lg text-primary transition-colors duration-150 hover:bg-primary-container lg:inline-flex">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
                 <span>Masuk Admin</span>
@@ -58,7 +58,7 @@
                     {{ $item['label'] }}
                 </a>
             @endforeach
-            <a href="{{ url('/admin') }}" @click="open = false"
+            <a href="{{ route('admin.dashboard') }}" @click="open = false"
                class="mt-2 inline-flex items-center justify-center gap-2 rounded-lg border border-outline-strong px-4 py-2.5 font-label text-label-lg text-primary hover:bg-primary-container">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
                 <span>Masuk Admin</span>

@@ -36,7 +36,7 @@
 
         <div class="flex flex-col gap-2 pt-6 font-body text-body-sm text-primary-container sm:flex-row sm:items-center sm:justify-between">
             <span>&copy; {{ date('Y') }} {{ Portal::setting('site_institution', 'Unit Bahasa Perguruan Tinggi') }}. Seluruh hak cipta dilindungi.</span>
-            <a href="{{ url('/admin') }}" class="underline transition-colors duration-150 hover:text-on-primary">Portal Pengelola Admin</a>
+            <a href="{{ route('admin.dashboard') }}" class="underline transition-colors duration-150 hover:text-on-primary">Portal Pengelola Admin</a>
         </div>
     </div>
 </footer>

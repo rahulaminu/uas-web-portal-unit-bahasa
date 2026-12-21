@@ -1,0 +1,121 @@
+@extends('layouts.admin')
+
+@section('title', 'Manajemen Program Layanan')
+
+@section('content')
+    <form method="GET" action="{{ route('admin.programs.index') }}" class="flex flex-col gap-3 rounded-md border border-outline bg-surface-card p-4 shadow-sm md:flex-row md:items-end">
+        <label class="flex min-w-0 flex-1 flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">Cari Program</span>
+            <span class="relative flex min-w-0 items-center">
+                <span class="material-symbols-outlined pointer-events-none absolute left-3 text-[20px] text-on-surface-muted" aria-hidden="true">search</span>
+                <input type="search" name="q" value="{{ $q }}" placeholder="Cari nama atau kategori program..."
+                       class="w-full rounded-lg border border-outline-strong bg-surface-card py-2.5 pl-10 pr-3.5 font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary">
+            </span>
+        </label>
+        <div class="flex flex-wrap gap-2">
+            <button type="submit" class="inline-flex items-center justify-center gap-1.5 rounded-lg bg-primary px-4 py-2.5 font-label text-label-lg text-on-primary transition-colors duration-150 hover:bg-primary-hover">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+                <span>Cari</span>
+            </button>
+            @if ($q !== '')
+                <a href="{{ route('admin.programs.index') }}" class="inline-flex items-center justify-center rounded-lg border border-outline-strong bg-surface-card px-4 py-2.5 font-label text-label-lg text-primary transition-colors duration-150 hover:bg-primary-container">
+                    Reset
+                </a>
+            @endif
+        </div>
+        <a href="{{ route('admin.programs.create') }}" class="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2.5 font-label text-label-lg text-on-primary transition-colors duration-150 hover:bg-primary-hover md:ml-auto md:w-auto">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+            <span>Tambah Program</span>
+        </a>
+    </form>
+
+    <p class="font-body text-body-sm text-on-surface-muted tabular-nums">
+        @if ($programs->total() > 0)
+            {{ $programs->total() }} program layanan ditemukan
+        @else
+            Tidak ada program yang sesuai
+        @endif
+    </p>
+
+    @if ($programs->isNotEmpty())
+        <div class="hidden overflow-hidden rounded-md border border-outline bg-surface-card shadow-sm lg:block">
+            <div class="overflow-x-auto">
+                <table class="w-full border-collapse text-left">
+                    <thead class="border-b border-outline bg-surface">
+                        <tr>
+                            <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-muted">Nama &amp; Kategori</th>
+                            <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-muted">Target Peserta</th>
+                            <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-muted">Status</th>
+                            <th scope="col" class="px-4 py-3 text-right font-label text-label-md text-on-surface-muted">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-outline">
+                        @foreach ($programs as $program)
+                            <tr class="hover:bg-surface">
+                                <td class="px-4 py-3.5">
+                                    <div class="break-words font-title text-title-md text-on-surface">{{ $program->name }}</div>
+                                    <div class="font-body text-body-sm text-on-surface-muted">{{ $program->category }}</div>
+                                </td>
+                                <td class="px-4 py-3.5 font-body text-body-md text-on-surface-muted">{{ $program->target_audience ?: '-' }}</td>
+                                <td class="whitespace-nowrap px-4 py-3.5">
+                                    <span class="rounded-full px-2.5 py-0.5 font-label text-label-md {{ $program->is_active ? 'bg-teal-container text-on-teal-container' : 'bg-surface-subtle text-on-surface-muted' }}">
+                                        {{ $program->is_active ? 'Aktif' : 'Nonaktif' }}
+                                    </span>
+                                </td>
+                                <td class="whitespace-nowrap px-4 py-3.5 text-right">
+                                    <div class="inline-flex items-center gap-2">
+                                        <a href="{{ route('admin.programs.edit', ['program' => $program]) }}"
+                                           class="inline-flex items-center rounded-lg border border-outline-strong bg-surface-card px-3 py-1.5 font-label text-label-md text-primary transition-colors duration-150 hover:bg-primary-container">
+                                            Edit
+                                        </a>
+                                        <x-admin-delete :action="route('admin.programs.destroy', ['program' => $program])" :name="$program->name" />
+                                    </div>
+                                </td>
+                            </tr>
+                        @endforeach
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 lg:hidden">
+            @foreach ($programs as $program)
+                <article class="flex flex-col gap-3 rounded-md border border-outline bg-surface-card p-4 shadow-sm">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="min-w-0">
+                            <h2 class="break-words font-title text-title-md text-on-surface">{{ $program->name }}</h2>
+                            <p class="font-body text-body-sm text-on-surface-muted">{{ $program->category }}</p>
+                        </div>
+                        <span class="shrink-0 rounded-full px-2.5 py-0.5 font-label text-label-sm {{ $program->is_active ? 'bg-teal-container text-on-teal-container' : 'bg-surface-subtle text-on-surface-muted' }}">
+                            {{ $program->is_active ? 'Aktif' : 'Nonaktif' }}
+                        </span>
+                    </div>
+                    @if ($program->target_audience)
+                        <p class="font-body text-body-sm text-on-surface-muted">Target: {{ $program->target_audience }}</p>
+                    @endif
+                    <div class="grid grid-cols-2 gap-2">
+                        <a href="{{ route('admin.programs.edit', ['program' => $program]) }}"
+                           class="inline-flex w-full items-center justify-center rounded-lg border border-outline-strong bg-surface-card px-3 py-1.5 font-label text-label-md text-primary transition-colors duration-150 hover:bg-primary-container">
+                            Edit
+                        </a>
+                        <x-admin-delete :action="route('admin.programs.destroy', ['program' => $program])" :name="$program->name" :full="true" />
+                    </div>
+                </article>
+            @endforeach
+        </div>
+
+        <div class="pt-1">
+            {{ $programs->links('partials.pagination', ['label' => 'program']) }}
+        </div>
+    @else
+        <div class="flex flex-col items-center gap-3 rounded-md border border-dashed border-outline-strong bg-surface-card px-6 py-12 text-center">
+            <span class="material-symbols-outlined text-[40px] text-on-surface-muted" aria-hidden="true">menu_book</span>
+            <h2 class="font-title text-title-lg text-on-surface">Program tidak ditemukan</h2>
+            <p class="max-w-md font-body text-body-md text-on-surface-muted">Ubah kata kunci atau tambahkan program layanan baru.</p>
+            <a href="{{ route('admin.programs.create') }}" class="mt-1 inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-2.5 font-label text-label-lg text-on-primary transition-colors duration-150 hover:bg-primary-hover">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                <span>Tambah Program</span>
+            </a>
+        </div>
+    @endif
+@endsection
