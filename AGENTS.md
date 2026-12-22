@@ -12,7 +12,7 @@ Selalu rujuk [docs/PRD.md](docs/PRD.md) sebagai sumber kebenaran spesifikasi fit
 - **Modul Khusus:** Jadwal Tes Bahasa dan Info Tarif (tabel utama: `language_tests`)
 - **Framework & Template:** Laravel 13, Blade
 - **Styling & Interaktivitas:** Tailwind CSS, Alpine.js (tanpa React/Vue/SPA bundler terpisah)
-- **Database Lokal:** MySQL
+- **Database Lokal:** PostgreSQL 17 via Docker (`compose.yaml`, port 5433; lihat [docs/migrasi-postgresql.md](docs/migrasi-postgresql.md))
 - **Database & Storage Produksi:** PostgreSQL (Supabase — **Data API dinonaktifkan**) & Supabase Storage (untuk seluruh unggahan gambar)
 - **Deployment Target:** Vercel
 - **Referensi Desain UI:** Folder `design/` (hasil ekspor dari Google Stitch melalui MCP)
@@ -83,5 +83,5 @@ Setiap kali agen menyelesaikan perubahan kode, lakukan verifikasi berikut:
    - CRUD modul khusus `language_tests` berjalan normal dengan pembuatan/penjagaan `slug` unik.
    - Validasi server-side menolak input tidak valid (mis. tarif negatif, kolom wajib kosong, jam selesai <= jam mulai).
    - Konten draft tidak bocor ke publik dan paginasi bekerja dengan benar.
-3. Jalankan `php artisan migrate:fresh --seed` (atau verifikasi seeder idempoten) untuk memastikan migrasi bersih.
+3. Pastikan PostgreSQL lokal aktif (`docker compose up -d`), lalu jalankan `php artisan migrate:fresh --seed` (atau verifikasi seeder idempoten) untuk memastikan migrasi bersih.
 4. Periksa tampilan di viewport **360 px** dan **1366 px** agar sesuai desain di `design/` dan tidak ada overflow horizontal.
