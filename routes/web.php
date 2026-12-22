@@ -15,6 +15,38 @@ use App\Http\Controllers\ProgramController;
 use App\Http\Controllers\ScheduleController;
 use Illuminate\Support\Facades\Route;
 
+// Aset publik disajikan lewat Laravel agar tidak bergantung pada static builder Vercel.
+$publicFile = static function (string $dir, string $path, int $maxAge) {
+    $base = realpath(public_path($dir));
+    $file = realpath(public_path($dir.'/'.$path));
+
+    abort_unless($base && $file && str_starts_with($file, $base.DIRECTORY_SEPARATOR) && is_file($file), 404);
+
+    $mimes = [
+        'css' => 'text/css; charset=UTF-8',
+        'js' => 'text/javascript; charset=UTF-8',
+        'json' => 'application/json',
+        'webp' => 'image/webp',
+        'png' => 'image/png',
+        'jpg' => 'image/jpeg',
+        'jpeg' => 'image/jpeg',
+        'svg' => 'image/svg+xml',
+        'ico' => 'image/x-icon',
+        'txt' => 'text/plain; charset=UTF-8',
+    ];
+    $mime = $mimes[strtolower(pathinfo($file, PATHINFO_EXTENSION))] ?? 'application/octet-stream';
+
+    return response(file_get_contents($file), 200, [
+        'Content-Type' => $mime,
+        'Cache-Control' => 'public, max-age='.$maxAge,
+    ]);
+};
+
+Route::get('/build/{path}', fn (string $path) => $publicFile('build', $path, 31536000))->where('path', '.*');
+Route::get('/images/{path}', fn (string $path) => $publicFile('images', $path, 86400))->where('path', '.*');
+Route::get('/favicon.ico', fn () => $publicFile('', 'favicon.ico', 86400));
+Route::get('/robots.txt', fn () => $publicFile('', 'robots.txt', 86400));
+
 Route::get('/', HomeController::class)->name('home');
 Route::get('/profil', [PageController::class, 'profile'])->name('profile');
 Route::get('/fasilitas', [PageController::class, 'facilities'])->name('facilities.index');

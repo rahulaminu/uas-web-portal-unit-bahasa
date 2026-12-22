@@ -176,4 +176,16 @@ class PublicPagesTest extends TestCase
             ->assertSeeText('Ruang Tes CBT')
             ->assertDontSeeText('Lab Bahasa Multimedia');
     }
+
+    public function test_built_assets_and_public_images_are_served_and_traversal_is_blocked(): void
+    {
+        $manifest = json_decode(file_get_contents(public_path('build/manifest.json')), true);
+        $css = '/build/'.$manifest['resources/css/app.css']['file'];
+
+        $this->get($css)->assertOk()->assertHeader('content-type', 'text/css; charset=UTF-8');
+        $this->get('/images/facility-cbt.webp')->assertOk()->assertHeader('content-type', 'image/webp');
+
+        $this->get('/build/../.env')->assertNotFound();
+        $this->get('/images/../.env')->assertNotFound();
+    }
 }

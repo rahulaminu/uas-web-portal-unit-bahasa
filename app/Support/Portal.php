@@ -148,7 +148,7 @@ final class Portal
         }
 
         if (Str::startsWith($path, 'images/')) {
-            return asset($path);
+            return '/'.$path;
         }
 
         return Storage::disk(config('filesystems.media_disk', 'public'))->url($path);

@@ -7,7 +7,9 @@ Aplikasi berjalan di Vercel Functions memakai runtime komunitas `vercel-php@0.9.
 | File | Fungsi |
 | --- | --- |
 | `api/index.php` | Entrypoint Laravel; mengarahkan `storage_path()` ke `/tmp/laravel` karena filesystem Vercel read-only |
-| `vercel.json` | Build `api/index.php` dengan `vercel-php@0.9.0`, file `public/**` via `@vercel/static`, semua rute non-aset diarahkan ke `api/index.php` |
+| `vercel.json` | Build `api/index.php` dengan `vercel-php@0.9.0`; semua rute diarahkan ke `api/index.php` |
+| `routes/web.php` | Menyajikan `/build/*`, `/images/*`, `/favicon.ico`, `/robots.txt` dari `public/` lewat Laravel (tidak bergantung static builder Vercel, aman dari path traversal) |
+| `AppServiceProvider` | `Vite::createAssetPathsUsing` → URL CSS/JS root-relative (`/build/...`), tidak bergantung nilai `APP_URL` |
 | `.vercelignore` | Tidak mengunggah `.env`, `vendor`, `node_modules`, `tests`, `storage/*`, `compose.yaml`, `design/`, `photo/` |
 | `public/build/` | Hasil `npm run build` **di-commit** (tidak lagi di-ignore) karena aset statis perlu ada saat build Vercel |
 
