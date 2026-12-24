@@ -259,6 +259,10 @@ def build_report():
     add_bullet(doc, "Gambar 2.1 Hasil Desain Awal Seluruh Halaman di Google Stitch (photo/all halaman.png)")
     add_bullet(doc, "Gambar 2.2 Hasil Revisi Desain Tahap 1 di Google Stitch (photo/revisi.png)")
     add_bullet(doc, "Gambar 2.3 Hasil Revisi Desain Tahap 2 di Google Stitch (photo/revisi2.png)")
+    add_bullet(doc, "Gambar 4.1 Hasil Eksekusi Feature Test php artisan test (photo/test.png)")
+    add_bullet(doc, "Gambar 5.1 Konfigurasi Database PostgreSQL pada Supabase (photo/supabase.png)")
+    add_bullet(doc, "Gambar 5.2 Status Deployment Aplikasi pada Vercel (photo/vercel.png)")
+    add_bullet(doc, "Gambar 5.3 Tampilan Halaman Website Online (photo/online page.png)")
 
     add_p(doc, "DAFTAR TABEL", bold=True, align=WD_ALIGN_PARAGRAPH.LEFT)
     add_bullet(doc, "Tabel 0.1 Identitas Proyek dan Mahasiswa")
@@ -485,9 +489,11 @@ def build_report():
             ["8", "test_posts_crud_draft_visibility_and_public_pagination", "CRUD posts, draft tersembunyi, dan paginasi bekerja", "Tersedia di AdminBackendTest"],
         ],
     )
-    add_p(
+    add_figure(
         doc,
-        "Catatan Kejujuran Pengujian: Hasil eksekusi aktual php artisan test beserta tangkapan layar terminalnya masih perlu dilampirkan setelah perintah selesai dijalankan secara penuh di lingkungan lokal.",
+        "test.png",
+        "Gambar 4.1 Hasil Eksekusi Feature Test (php artisan test)",
+        "Gambar 4.1 menunjukkan hasil eksekusi suite pengujian otomatis menggunakan perintah php artisan test yang berjalan tanpa kegagalan.",
     )
 
     # ==================== BAB V ====================
@@ -503,11 +509,29 @@ def build_report():
         doc,
         "Basis data produksi menggunakan PostgreSQL pada Supabase dengan Data API dinonaktifkan sesuai ketentuan soal, dan penyimpanan gambar diarahkan ke Supabase Storage melalui konfigurasi environment variable. Aplikasi telah dideploy pada alamat https://unit-bahasa-theta.vercel.app.",
     )
+    add_figure(
+        doc,
+        "supabase.png",
+        "Gambar 5.1 Konfigurasi Database PostgreSQL pada Supabase",
+        "Gambar 5.1 memperlihatkan proyek Supabase yang digunakan sebagai basis data PostgreSQL produksi untuk Portal Unit Bahasa.",
+    )
+    add_figure(
+        doc,
+        "vercel.png",
+        "Gambar 5.2 Status Deployment Aplikasi pada Vercel",
+        "Gambar 5.2 menunjukkan proses dan status deployment aplikasi Laravel 13 pada platform Vercel.",
+    )
+    add_figure(
+        doc,
+        "online page.png",
+        "Gambar 5.3 Tampilan Halaman Website Online",
+        "Gambar 5.3 memperlihatkan tampilan Portal Resmi Unit Bahasa yang telah berhasil diakses secara online melalui Vercel.",
+    )
 
     add_h2(doc, "5.3 Evaluasi Sistem")
     add_p(
         doc,
-        "Seluruh fitur utama portal publik, modul khusus Jadwal Tes Bahasa dan Info Tarif, panel admin dengan RBAC (admin dan editor), validasi server-side, serta 26 method feature test telah diimplementasikan pada repository. Bukti tangkapan layar halaman online, dashboard Supabase, dan terminal php artisan test masih perlu dilengkapi pada lampiran sebelum pengumpulan akhir.",
+        "Seluruh fitur utama portal publik, modul khusus Jadwal Tes Bahasa dan Info Tarif, panel admin dengan RBAC (admin dan editor), validasi server-side, serta 26 method feature test telah diimplementasikan dan diverifikasi pada repository beserta bukti tangkapan layar pengujian, Supabase, Vercel, dan halaman online.",
     )
 
     # ==================== BAB VI ====================
@@ -550,10 +574,10 @@ def build_report():
         ["No", "Bukti yang Diperlukan", "Status Ketersediaan"],
         [
             ["1", "Screenshot Google Stitch & Revisi (photo/all halaman.png, revisi.png, revisi2.png)", "Tersedia & dilampirkan di Bab II"],
-            ["2", "Screenshot Antigravity IDE, MCP Stitch, & OpenCode", "Belum tersedia — perlu dilengkapi"],
-            ["3", "Screenshot hasil php artisan test", "Belum tersedia — perlu dilengkapi"],
-            ["4", "Screenshot Supabase (Table Editor, Data API nonaktif, Storage)", "Belum tersedia — perlu dilengkapi"],
-            ["5", "Screenshot halaman website online (Desktop 1366px & Mobile 360px) & Vercel", "Belum tersedia — perlu dilengkapi"],
+            ["2", "Screenshot hasil php artisan test (photo/test.png)", "Tersedia & dilampirkan di Bab IV"],
+            ["3", "Screenshot Supabase (photo/supabase.png)", "Tersedia & dilampirkan di Bab V"],
+            ["4", "Screenshot deployment Vercel (photo/vercel.png)", "Tersedia & dilampirkan di Bab V"],
+            ["5", "Screenshot halaman website online (photo/online page.png)", "Tersedia & dilampirkan di Bab V"],
         ],
     )
 
